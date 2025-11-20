@@ -55,7 +55,11 @@ group :development do
 
   # Add speed badges [https://github.com/MiniProfiler/rack-mini-profiler]
   # gem "rack-mini-profiler"
-
+ gem "bootstrap", "~> 5.3"
+ gem "autoprefixer-rails"
+ gem "font-awesome-sass", "~> 6.1"
+ gem "simple_form"
+ gem "sassc-rails"
   # Speed up commands on slow machines / big apps [https://github.com/rails/spring]
   # gem "spring"
 end
